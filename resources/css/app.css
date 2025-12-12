@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply font-serif text-accent;
+    }
+
+    body {
+        @apply font-sans text-gray-600 antialiased bg-white;
+    }
+
+    .btn-primary {
+        @apply px-4 py-2 bg-primary text-white font-medium uppercase tracking-wider hover:bg-primary-dark transition duration-150 ease-in-out;
+    }
+
+    .btn-outline {
+        @apply px-4 py-2 border border-primary text-primary font-medium uppercase tracking-wider hover:bg-primary hover:text-white transition duration-150 ease-in-out;
+    }
+}
